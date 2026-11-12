@@ -9,7 +9,7 @@ Requirements for the activity can be found in the [lab PDF](04_SQLI_LAB.pdf).
 - Burp Suite [Community Edition](https://portswigger.net/burp/communitydownload)
 
 # SEED Labs
-The tasks for this activities are described in the attached [PDF](SEED%20Labs/Web_SQL_Injection.pdf)
+The tasks for this activity are described in the attached [PDF](SEED%20Labs/Web_SQL_Injection.pdf).
 ## Setup
 To execute the vulnerable web application a machine with Fedora 44 and Docker was used. You can also use the [pre-built SEED VM](https://seedsecuritylabs.org/labsetup.html).
 
