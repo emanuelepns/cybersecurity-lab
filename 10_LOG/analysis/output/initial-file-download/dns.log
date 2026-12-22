@@ -1,0 +1,12 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	dns
+#open	2026-12-21-15-02-11
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	proto	trans_id	rtt	query	qclass	qclass_name	qtype	qtype_name	rcode	rcode_name	AA	TC	RD	RA	Z	answers	TTLs	rejected
+#types	time	string	addr	port	addr	port	enum	count	interval	string	count	string	count	string	count	string	bool	bool	bool	bool	count	vector[string]	vector[interval]	bool
+1785983577.949484	CgdGbw32BN05wgDSs8	10.8.6.101	58711	10.8.6.1	53	udp	8228	0.026326	accounts.google.com	1	C_INTERNET	1	A	0	NOERROR	F	F	T	T	0	142.250.113.84	5.000000	F
+1785983578.376526	CkJtdpzDRHDssCh3c	10.8.6.101	55143	10.8.6.1	53	udp	52195	0.094589	motionboxstudio.us	1	C_INTERNET	1	A	0	NOERROR	F	F	T	T	0	45.131.64.6	5.000000	F
+1785983579.296565	CvHEQe2dOBT8R0uNf3	10.8.6.101	56729	10.8.6.1	53	udp	39850	0.067008	beeflex.online	1	C_INTERNET	1	A	0	NOERROR	F	F	T	T	0	104.21.27.231,172.67.169.207	5.000000,5.000000	F
+#close	2026-12-21-15-02-11

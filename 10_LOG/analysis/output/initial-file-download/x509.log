@@ -1,0 +1,17 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	x509
+#open	2026-12-21-15-02-11
+#fields	ts	fingerprint	certificate.version	certificate.serial	certificate.subject	certificate.issuer	certificate.not_valid_before	certificate.not_valid_after	certificate.key_alg	certificate.sig_alg	certificate.key_type	certificate.key_length	certificate.exponent	certificate.curve	san.dns	san.uri	san.email	san.ip	basic_constraints.ca	basic_constraints.path_len	host_cert	client_cert
+#types	time	string	count	string	string	string	time	time	string	string	string	count	string	string	vector[string]	vector[string]	vector[string]	vector[addr]	bool	count	bool	bool
+1785983578.165657	7e27ba9e8d97ea29ee9ef4ade15f1ee7a75fc35fc5537b22a063b610b33d230a	3	73E861DF8E7DC57E0AD82B1784981201	CN=accounts.google.com	CN=WE2,O=Google Trust Services,C=US	1784563717.000000	1791821316.000000	id-ecPublicKey	ecdsa-with-SHA256	ecdsa	256	-	prime256v1	accounts.google.com,*.partner.android.com,mtls.accounts.google.com	-	-	-	F	-	T	F
+1785983578.165657	9c3f2fd11c57d7c649ad5a0932c0f0d29756f6a0a1c74c43e1e89a62d64cd320	3	7FF32D6B409D15D5965B05873A7C72E0	CN=WE2,O=Google Trust Services,C=US	CN=GTS Root R4,O=Google Trust Services LLC,C=US	1702454400.000000	1866286800.000000	id-ecPublicKey	ecdsa-with-SHA384	ecdsa	256	-	prime256v1	-	-	-	-	T	0	F	F
+1785983578.165657	76b27b80a58027dc3cf1da68dac17010ed93997d0b603e2fadbe85012493b5a7	3	7FE530BF331343BEDD821610493D8A1B	CN=GTS Root R4,O=Google Trust Services LLC,C=US	CN=GlobalSign Root CA,OU=Root CA,O=GlobalSign nv-sa,C=BE	1700016201.000000	1832626842.000000	id-ecPublicKey	sha256WithRSAEncryption	ecdsa	384	-	secp384r1	-	-	-	-	T	-	F	F
+1785983578.901428	f6655418b819fd62387bb4c4e46376e49e78c779b65d8288eaacc84371922b09	3	050D06B8912871C1D21DEA441A2AA1D39F28	CN=motionboxstudio.us	CN=YR2,O=Let's Encrypt,C=US	1784535829.000000	1792311828.000000	rsaEncryption	sha256WithRSAEncryption	rsa	2048	65537	-	motionboxstudio.us,www.motionboxstudio.us	-	-	-	F	-	T	F
+1785983578.901428	238b85a0099c65b970477d5724f1a1d475ce5058cffe4efa8733899bdb863c47	3	4EBD24947E24D394802D84A52FD5B319	CN=YR2,O=Let's Encrypt,C=US	CN=Root YR,O=ISRG,C=US	1756850400.000000	1851544799.000000	rsaEncryption	sha256WithRSAEncryption	rsa	2048	65537	-	-	-	-	-	T	0	F	F
+1785983578.901428	072639d0b140d5bffae16ad9c3f6cc6086040621f51ee61a6d46a8915c07cf76	3	F24B6D17F9D9AD7CB1C9FEA78782699F	CN=Root YR,O=ISRG,C=US	CN=ISRG Root X1,O=Internet Security Research Group,C=US	1778623200.000000	1977775199.000000	rsaEncryption	sha256WithRSAEncryption	rsa	4096	65537	-	-	-	-	-	T	-	F	F
+1785983579.584376	65792cb45005bd8f2f0b6949e9d802b7c146c0d047462001fbea702d01191e0b	3	FB507CEC05A87BF20EA60F5FAA7E2CD2	CN=beeflex.online	CN=WE1,O=Google Trust Services,C=US	1784378064.000000	1792157514.000000	id-ecPublicKey	ecdsa-with-SHA256	ecdsa	256	-	prime256v1	beeflex.online,*.beeflex.online	-	-	-	F	-	T	F
+1785983579.584376	1dfc1605fbad358d8bc844f76d15203fac9ca5c1a79fd4857ffaf2864fbebf96	3	7FF31977972C224A76155D13B6D685E3	CN=WE1,O=Google Trust Services,C=US	CN=GTS Root R4,O=Google Trust Services LLC,C=US	1702454400.000000	1866286800.000000	id-ecPublicKey	ecdsa-with-SHA384	ecdsa	256	-	prime256v1	-	-	-	-	T	0	F	F
+#close	2026-12-21-15-02-11

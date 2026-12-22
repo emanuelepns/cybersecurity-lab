@@ -1,0 +1,11 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	analyzer
+#open	2026-12-21-15-05-53
+#fields	ts	cause	analyzer_kind	analyzer_name	uid	fuid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	failure_reason	failure_data
+#types	time	string	string	string	string	string	addr	port	addr	port	string	string
+1785981700.624160	violation	protocol	SSL	COhIPy26mZ71OeQFji	-	10.8.6.101	58536	185.14.92.102	443	Invalid version in TLS connection. Version: 1279	-
+1785981702.020594	violation	protocol	SSL	CN97yxtwObp0cQ9U7	-	10.8.6.101	58537	185.14.92.102	443	Invalid version in TLS connection. Version: 1279	-
+#close	2026-12-21-15-05-53

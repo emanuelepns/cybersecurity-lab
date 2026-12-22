@@ -1,0 +1,12 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	ssl
+#open	2026-12-21-15-02-11
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	version	cipher	curve	server_name	resumed	last_alert	next_protocol	established	ssl_history	cert_chain_fps	client_cert_chain_fps	sni_matches_cert
+#types	time	string	addr	port	addr	port	string	string	string	string	bool	string	string	bool	string	vector[string]	vector[string]	bool
+1785983578.135837	CXt82F2t6NT7iGG2mk	10.8.6.101	49807	142.250.113.84	443	TLSv12	TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256	x25519	accounts.google.com	F	-	-	T	CsxknGIti	7e27ba9e8d97ea29ee9ef4ade15f1ee7a75fc35fc5537b22a063b610b33d230a,9c3f2fd11c57d7c649ad5a0932c0f0d29756f6a0a1c74c43e1e89a62d64cd320,76b27b80a58027dc3cf1da68dac17010ed93997d0b603e2fadbe85012493b5a7	(empty)	T
+1785983578.745507	CwRzG434Z6wPMYMsIc	10.8.6.101	49811	45.131.64.6	443	TLSv12	TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384	x25519	motionboxstudio.us	F	-	-	T	CsxknGIi	f6655418b819fd62387bb4c4e46376e49e78c779b65d8288eaacc84371922b09,238b85a0099c65b970477d5724f1a1d475ce5058cffe4efa8733899bdb863c47,072639d0b140d5bffae16ad9c3f6cc6086040621f51ee61a6d46a8915c07cf76	(empty)	T
+1785983579.536459	CvmI7x2pRlAVWZJwBj	10.8.6.101	49813	104.21.27.231	443	TLSv12	TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256	x25519	beeflex.online	F	-	-	T	CsxknGIti	65792cb45005bd8f2f0b6949e9d802b7c146c0d047462001fbea702d01191e0b,1dfc1605fbad358d8bc844f76d15203fac9ca5c1a79fd4857ffaf2864fbebf96,76b27b80a58027dc3cf1da68dac17010ed93997d0b603e2fadbe85012493b5a7	(empty)	T
+#close	2026-12-21-15-02-11

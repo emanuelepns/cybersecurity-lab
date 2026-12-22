@@ -1,0 +1,15 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	conn
+#open	2026-12-21-15-02-11
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	proto	service	duration	orig_bytes	resp_bytes	conn_state	local_orig	local_resp	missed_bytes	history	orig_pkts	orig_ip_bytes	resp_pkts	resp_ip_bytes	tunnel_parents
+#types	time	string	addr	port	addr	port	enum	string	interval	count	count	string	bool	bool	count	string	count	count	count	count	set[string]
+1785983577.949484	CgdGbw32BN05wgDSs8	10.8.6.101	58711	10.8.6.1	53	udp	dns	0.026326	37	53	SF	T	T	0	Dd	1	65	1	81	-
+1785983578.376526	CkJtdpzDRHDssCh3c	10.8.6.101	55143	10.8.6.1	53	udp	dns	0.094589	36	52	SF	T	T	0	Dd	1	64	1	80	-
+1785983579.296565	CvHEQe2dOBT8R0uNf3	10.8.6.101	56729	10.8.6.1	53	udp	dns	0.067008	32	64	SF	T	T	0	Dd	1	60	1	92	-
+1785983579.364126	CvmI7x2pRlAVWZJwBj	10.8.6.101	49813	104.21.27.231	443	tcp	ssl	0.793409	1012	1130515	SF	T	F	0	ShADadFf	144	6784	831	1163759	-
+1785983577.976353	CXt82F2t6NT7iGG2mk	10.8.6.101	49807	142.250.113.84	443	tcp	ssl	2.176686	1216	4852	SF	T	F	0	ShADadFf	9	1588	11	5296	-
+1785983578.472123	CwRzG434Z6wPMYMsIc	10.8.6.101	49811	45.131.64.6	443	tcp	ssl	1.801242	1048	5710	SF	T	F	0	ShADadFf	9	1420	12	6194	-
+#close	2026-12-21-15-02-11
